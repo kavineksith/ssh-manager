@@ -1,0 +1,9 @@
+# Never commit secrets
+*.pem
+*.key
+id_*
+!id_*.pub.sample
+secrets.env
+*.env
+!example.env.sample
+.publish-work/
